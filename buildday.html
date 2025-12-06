@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quoter</title>
+    <link rel="stylesheet" href="buildday.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  </head>
+  <body>
+    <nav>
+      <h1 class="title">Quote Saver</h1>
+      <p class="title-para">Keep forgetting your Favourite Quote?</p>
+      <p class="title-para">Don't worry , Save it here!!</p>
+    </nav>
+    <div class="container">
+      <textarea
+        name="text"
+        class="text-area"
+        id="texty-area"
+        placeholder="Enter your Quote....."
+      ></textarea>
+      <button class="add" id="add-btn">Add Quote</button>
+    </div>
+    <div class="quotes-list">
+      <ul class="quotes" id="listquote">
+      </ul>
+    </div>
+    <p id="emptyState" class="empty-state">Aww shucks , no quotes yet :&#40;</p>
+    <script src="buildday.js"></script>
+  </body>
+</html>

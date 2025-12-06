@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f6f8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+nav {
+  width: 80%;
+  max-width: 600px;
+  padding: 40px 0 20px 0;
+  text-align: center;
+  border-bottom: 3px solid lightgray;
+  margin-bottom: 40px;
+}
+
+.title {
+  color: navy;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.title-para {
+  color: rgb(121, 120, 120);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.container {
+  display: flex;
+  gap: 10px;
+  width: 80%;
+  max-width: 600px;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.text-area {
+  flex-grow: 1;
+  height: 50px;
+  padding: 12px 20px;
+  background-color: white;
+  border: 2px solid lightgray;
+  border-radius: 30px;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+.text-area:focus {
+  border-color: navy;
+  box-shadow: 0 4px 12px rgba(0, 0, 128, 0.15);
+}
+.text-area::placeholder {
+  color: #999;
+  font-style: italic;
+  text-align: center;
+}
+.add {
+  height: 50px;
+  padding: 0 30px;
+  background-color: darkolivegreen;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.add:hover {
+  transform: translateY(-2px) ;
+}
+
+.add:active {
+  transform: translateY(0);
+}
+.empty-state {
+  text-align: center;
+  font-style: italic;
+  font-size: 1.3rem;
+  margin-top: 20px;
+  display: block;
+}
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap:20px;
+}
+li {
+  background-color: rgb(255, 255, 255);
+  border: 3px solid navy;
+  width:400px;
+  padding: 20px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+i{
+    color: rgb(197, 35, 35);
+    transition: all 0.5s ease;
+}
+i:hover{
+ transform: scale(1.1);
+}
+i:active{
+    transform: translateY(-2px);
+}
